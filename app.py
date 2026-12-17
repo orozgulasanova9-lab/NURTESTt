@@ -305,11 +305,11 @@ def login():
     <div class="card" style="max-width:420px;margin:40px auto;">
       <span class="badge">КАБИНЕТ УЧИТЕЛЯ</span>
       <h2 style="margin:10px 0 6px;">Вход в {{ s.platform_name }}</h2>
-      <p class="muted">PIN-код по умолчанию: <b>1234</b>.</p>
+      <p class="muted">PIN-код по умолчанию: <b>Nurik</b>.</p>
       {% if error %}<div class="alert">{{ error }}</div>{% endif %}
       <form method="post">
         <label>PIN-код</label>
-        <input type="password" name="pin" placeholder="Nurik" required autofocus>
+        <input type="password" name="pin" placeholder="1234" required autofocus>
         <button class="btn btn-primary" style="width:100%;margin-top:16px;" type="submit">Войти</button>
       </form>
     </div>
