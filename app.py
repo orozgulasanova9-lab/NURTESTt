@@ -305,7 +305,7 @@ def login():
     <div class="card" style="max-width:420px;margin:40px auto;">
       <span class="badge">КАБИНЕТ УЧИТЕЛЯ</span>
       <h2 style="margin:10px 0 6px;">Вход в {{ s.platform_name }}</h2>
-      <p class="muted">PIN-код по умолчанию: <b>Nurik</b>.</p>
+      <p class="muted">PIN-код по умолчанию: <b>1234</b>.</p>
       {% if error %}<div class="alert">{{ error }}</div>{% endif %}
       <form method="post">
         <label>PIN-код</label>
@@ -364,8 +364,8 @@ def admin_panel():
         action = request.form.get("action", "save_admin")
         if action == "save_admin":
             platform_name = request.form.get("platform_name", "NURtest").strip() or "NURtest"
-            teacher_pin = request.form.get("teacher_pin", "1234").strip() or "1234"
-            admin_pin = request.form.get("admin_pin", "9999").strip() or "9999"
+            teacher_pin = request.form.get("teacher_pin", "8888").strip() or "8888"
+            admin_pin = request.form.get("admin_pin", "2009").strip() or "2009"
             db.execute(
                 "UPDATE settings SET platform_name = ?, teacher_pin = ?, admin_pin = ? WHERE id = 1",
                 (platform_name, teacher_pin, admin_pin),
