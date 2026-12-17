@@ -309,7 +309,7 @@ def login():
       {% if error %}<div class="alert">{{ error }}</div>{% endif %}
       <form method="post">
         <label>PIN-код</label>
-        <input type="password" name="pin" placeholder="1234" required autofocus>
+        <input type="password" name="pin" placeholder="Nurik" required autofocus>
         <button class="btn btn-primary" style="width:100%;margin-top:16px;" type="submit">Войти</button>
       </form>
     </div>
